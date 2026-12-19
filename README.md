@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/still/monthly.svg"><img src="cards/monthly.svg" width="100%" alt="Monthly contributions, 1 Jan 2026 – 18 Dec 2026. Jan 2, Feb 0, Mar 0, Apr 7, May 34, Jun 32, Jul 30, Aug 145, Sep 409, Oct 306, Nov 390, Dec 85. Current streak 0 days. 112 active days. Busiest day 8 Oct 2026 (55)."></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/still/monthly.svg"><img src="cards/monthly.svg" width="100%" alt="Monthly contributions, 1 Jan 2026 – 19 Dec 2026. Jan 2, Feb 0, Mar 0, Apr 7, May 34, Jun 32, Jul 30, Aug 145, Sep 409, Oct 306, Nov 390, Dec 92. Current streak 1 days. 113 active days. Busiest day 8 Oct 2026 (55)."></picture>
 </p>
 
 <p align="center">
@@ -36,6 +36,6 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/here-2007#year-list-container"><picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/still/calendar.svg"><img src="cards/calendar.svg" width="100%" alt="GitHub contribution calendar for here-2007, 14 Dec 2025 – 18 Dec 2026. 1,440 contributions. Open the public activity."></picture></a>
+<a href="https://github.com/here-2007#year-list-container"><picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/still/calendar.svg"><img src="cards/calendar.svg" width="100%" alt="GitHub contribution calendar for here-2007, 14 Dec 2025 – 19 Dec 2026. 1,447 contributions. Open the public activity."></picture></a>
 </p>
 <!-- End profile cards -->
